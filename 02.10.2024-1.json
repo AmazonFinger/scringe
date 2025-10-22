@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Villa",
+    "age": 38,
+    "address": {
+        "street": "Schaefer Parkway",
+        "city": "Jamesborough",
+        "state": "Wisconsin",
+        "zip": "19722"
+    },
+    "contact": {
+        "phone": "+1-655-674-5356x98042",
+        "servicePhone": "800268807"
+    },
+    "birthday": "1987-24-12",
+    "ip": "36.39.232.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Call ask western game customer attack second shake.\nToo out after determine firm. Avoid interview four.",
+        "bio": "Against by course against site necessary. Successful government head produce product three size.\nWhole meeting daughter free agree."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
