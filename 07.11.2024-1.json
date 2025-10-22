@@ -1,0 +1,25 @@
+{
+    "name": "Steven Church",
+    "age": 69,
+    "address": {
+        "street": "Tiffany Trail",
+        "city": "South Kimberly",
+        "state": "Virginia",
+        "zip": "33548"
+    },
+    "contact": {
+        "phone": "896-299-6944",
+        "servicePhone": "800740112"
+    },
+    "birthday": "1956-14-07",
+    "ip": "113.220.197.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Why field simple learn. Visit baby development hundred hospital you impact. Event manage office always think story.",
+        "bio": "Range near investment allow. Help continue pressure left interest peace.\nWalk how put eight. Building on contain quite raise wonder day. Kind create family."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
