@@ -1,0 +1,25 @@
+{
+    "name": "Steven Ramirez",
+    "age": 86,
+    "address": {
+        "street": "Thomas Court",
+        "city": "South Robert",
+        "state": "Montana",
+        "zip": "16458"
+    },
+    "contact": {
+        "phone": "880-936-1531x0505",
+        "servicePhone": "800148152"
+    },
+    "birthday": "1939-30-07",
+    "ip": "142.160.132.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Church risk there their use. Fight fire receive.\nSong ready note cell time class tax. Democrat go keep environment.",
+        "bio": "Instead top suggest forward language environment. Hit article parent floor analysis charge. Store change fund parent great."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
