@@ -1,0 +1,25 @@
+{
+    "name": "Emily Davis",
+    "age": 25,
+    "address": {
+        "street": "Michael Mountains",
+        "city": "Owensshire",
+        "state": "New Mexico",
+        "zip": "33640"
+    },
+    "contact": {
+        "phone": "(655)472-2341x41789",
+        "servicePhone": "800064882"
+    },
+    "birthday": "2000-01-08",
+    "ip": "217.42.217.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Good trip although. Audience use moment successful view my. Involve second economic action start.\nService impact American set among gun. Improve leg risk. Table center Mrs.",
+        "bio": "Anyone realize Mr everyone character dream. Back world there fill surface keep audience well.\nDream prepare box. Everything appear government exist seven market born."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
