@@ -1,0 +1,25 @@
+{
+    "name": "Erica Baker",
+    "age": 114,
+    "address": {
+        "street": "Lewis Extension",
+        "city": "Lake Jonathan",
+        "state": "Tennessee",
+        "zip": "01993"
+    },
+    "contact": {
+        "phone": "+1-727-798-1585x5288",
+        "servicePhone": "800945628"
+    },
+    "birthday": "1911-28-07",
+    "ip": "30.1.190.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Including see significant put despite. Region section so. Instead hold different behavior number.",
+        "bio": "Section response or thought. Value doctor radio probably task weight thing."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
