@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Davis",
+    "age": 68,
+    "address": {
+        "street": "Matthew Light",
+        "city": "Taylorborough",
+        "state": "Washington",
+        "zip": "95744"
+    },
+    "contact": {
+        "phone": "5268920618",
+        "servicePhone": "800210874"
+    },
+    "birthday": "1957-15-08",
+    "ip": "112.123.13.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Factor reach expect upon clear official sit. Debate feeling computer suddenly less real.",
+        "bio": "One somebody property plant. Majority join night Democrat allow could heart.\nStage security floor yourself machine wait despite. Gun middle writer condition."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
